@@ -1,4 +1,4 @@
-## Font Versions
+## Font Variations
 Three variations of the font are generated for each release:
 - `nasin-nanpa-4.x.x.otf` - the "main" version; uses UCSUR and ligatures from latin characters
 - `nasin-nanpa-4.x.x-UCSUR.otf` - the "UCSUR only" version; doesn't have latin ligatures
